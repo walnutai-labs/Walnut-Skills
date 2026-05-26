@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "generated_at": "2026-05-26T00:00:00.000Z",
+  "repository": "https://github.com/walnutai-labs/Walnut-Skills",
+  "skills": {
+    "frontend-design": {
+      "name": "frontend-design",
+      "description": "Create distinctive, production-grade frontend interfaces with high design quality. Generates creative, polished code that avoids generic AI aesthetics.",
+      "author": { "name": "Walnut AI", "email": "support@walnut.ai" },
+      "category": "development",
+      "version": "1.0.0",
+      "source": {
+        "type": "github",
+        "url": "https://github.com/walnutai-labs/Walnut-Skills",
+        "path": "skills/frontend-design",
+        "ref": "main"
+      }
+    }
+  }
+}

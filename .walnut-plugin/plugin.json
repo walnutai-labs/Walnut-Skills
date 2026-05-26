@@ -1,0 +1,13 @@
+{
+  "name": "walnut-skills",
+  "description": "Official skills for Walnut AI — specialized capabilities that enhance coding assistance across frontend design, code review, security, and more.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Walnut AI",
+    "email": "support@walnut.ai"
+  },
+  "homepage": "https://walnut.ai",
+  "repository": "https://github.com/walnutai-labs/Walnut-Skills",
+  "license": "MIT",
+  "keywords": ["walnut", "skills", "frontend", "design", "coding", "ai"]
+}
