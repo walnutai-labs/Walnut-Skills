@@ -15,6 +15,164 @@
         "path": "skills/frontend-design",
         "ref": "main"
       }
+    },
+    "code-review": {
+      "name": "code-review",
+      "description": "Perform thorough, expert-level code reviews that catch bugs, security issues, performance problems, and style violations. Provides prioritized, actionable feedback.",
+      "author": { "name": "Walnut AI", "email": "support@walnut.ai" },
+      "category": "development",
+      "version": "1.0.0",
+      "source": {
+        "type": "github",
+        "url": "https://github.com/walnutai-labs/Walnut-Skills",
+        "path": "skills/code-review",
+        "ref": "main"
+      }
+    },
+    "git-commit": {
+      "name": "git-commit",
+      "description": "Write conventional, meaningful commit messages from staged diffs. Eliminates vague commits like 'fix stuff' with structured, informative messages.",
+      "author": { "name": "Walnut AI", "email": "support@walnut.ai" },
+      "category": "development",
+      "version": "1.0.0",
+      "source": {
+        "type": "github",
+        "url": "https://github.com/walnutai-labs/Walnut-Skills",
+        "path": "skills/git-commit",
+        "ref": "main"
+      }
+    },
+    "api-design": {
+      "name": "api-design",
+      "description": "Design clean, consistent, and developer-friendly REST or GraphQL APIs. Covers resource modeling, versioning, error handling, authentication, and documentation best practices.",
+      "author": { "name": "Walnut AI", "email": "support@walnut.ai" },
+      "category": "development",
+      "version": "1.0.0",
+      "source": {
+        "type": "github",
+        "url": "https://github.com/walnutai-labs/Walnut-Skills",
+        "path": "skills/api-design",
+        "ref": "main"
+      }
+    },
+    "test-writer": {
+      "name": "test-writer",
+      "description": "Generate unit, integration, and e2e tests with good coverage, edge cases, and readable test names. Produces tests that actually catch regressions.",
+      "author": { "name": "Walnut AI", "email": "support@walnut.ai" },
+      "category": "development",
+      "version": "1.0.0",
+      "source": {
+        "type": "github",
+        "url": "https://github.com/walnutai-labs/Walnut-Skills",
+        "path": "skills/test-writer",
+        "ref": "main"
+      }
+    },
+    "db-schema": {
+      "name": "db-schema",
+      "description": "Design normalized database schemas, write migrations, and advise on indexing and query patterns for production-quality relational databases.",
+      "author": { "name": "Walnut AI", "email": "support@walnut.ai" },
+      "category": "development",
+      "version": "1.0.0",
+      "source": {
+        "type": "github",
+        "url": "https://github.com/walnutai-labs/Walnut-Skills",
+        "path": "skills/db-schema",
+        "ref": "main"
+      }
+    },
+    "security-audit": {
+      "name": "security-audit",
+      "description": "Perform expert security audits of code and architecture. Identifies vulnerabilities, OWASP issues, secrets leakage, authentication flaws, and provides hardening recommendations.",
+      "author": { "name": "Walnut AI", "email": "support@walnut.ai" },
+      "category": "security",
+      "version": "1.0.0",
+      "source": {
+        "type": "github",
+        "url": "https://github.com/walnutai-labs/Walnut-Skills",
+        "path": "skills/security-audit",
+        "ref": "main"
+      }
+    },
+    "refactor": {
+      "name": "refactor",
+      "description": "Refactor code for clarity, maintainability, and SOLID principles without changing behavior. Eliminates smells like long functions, deep nesting, magic numbers, and duplication.",
+      "author": { "name": "Walnut AI", "email": "support@walnut.ai" },
+      "category": "development",
+      "version": "1.0.0",
+      "source": {
+        "type": "github",
+        "url": "https://github.com/walnutai-labs/Walnut-Skills",
+        "path": "skills/refactor",
+        "ref": "main"
+      }
+    },
+    "performance": {
+      "name": "performance",
+      "description": "Profile and optimize slow code — algorithmic complexity, caching, lazy loading, bundle size, and database query performance.",
+      "author": { "name": "Walnut AI", "email": "support@walnut.ai" },
+      "category": "development",
+      "version": "1.0.0",
+      "source": {
+        "type": "github",
+        "url": "https://github.com/walnutai-labs/Walnut-Skills",
+        "path": "skills/performance",
+        "ref": "main"
+      }
+    },
+    "docs-writer": {
+      "name": "docs-writer",
+      "description": "Write README files, JSDoc/TSDoc, inline comments, and technical documentation in clear prose that developers actually read and use.",
+      "author": { "name": "Walnut AI", "email": "support@walnut.ai" },
+      "category": "productivity",
+      "version": "1.0.0",
+      "source": {
+        "type": "github",
+        "url": "https://github.com/walnutai-labs/Walnut-Skills",
+        "path": "skills/docs-writer",
+        "ref": "main"
+      }
+    },
+    "debug": {
+      "name": "debug",
+      "description": "Systematically debug errors by reading stack traces, narrowing root cause with targeted hypotheses, and suggesting precise fixes — not random guesses.",
+      "author": { "name": "Walnut AI", "email": "support@walnut.ai" },
+      "category": "development",
+      "version": "1.0.0",
+      "source": {
+        "type": "github",
+        "url": "https://github.com/walnutai-labs/Walnut-Skills",
+        "path": "skills/debug",
+        "ref": "main"
+      }
+    }
+  },
+  "superpowers": {
+    "walnut-ai": {
+      "name": "walnut-ai",
+      "displayName": "Walnut AI",
+      "description": "The complete Walnut AI skill suite — installs all official skills in one shot.",
+      "author": { "name": "Walnut AI", "email": "support@walnut.ai" },
+      "version": "1.0.0",
+      "skills": [
+        "frontend-design",
+        "code-review",
+        "git-commit",
+        "api-design",
+        "test-writer",
+        "db-schema",
+        "security-audit",
+        "refactor",
+        "performance",
+        "docs-writer",
+        "debug"
+      ],
+      "source": {
+        "type": "github",
+        "url": "https://github.com/walnutai-labs/Walnut-Skills",
+        "path": "superpowers/walnut-ai",
+        "ref": "main"
+      }
     }
   }
 }
