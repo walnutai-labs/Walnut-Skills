@@ -145,13 +145,26 @@
         "path": "skills/debug",
         "ref": "main"
       }
+    },
+    "testing-qa": {
+      "name": "testing-qa",
+      "description": "Write thorough, maintainable tests across unit, integration, and end-to-end levels. Covers test strategy, coverage analysis, mocking patterns, and framework-specific best practices.",
+      "author": { "name": "Walnut AI", "email": "support@walnut.ai" },
+      "category": "development",
+      "version": "1.0.0",
+      "source": {
+        "type": "github",
+        "url": "https://github.com/walnutai-labs/Walnut-Skills",
+        "path": "skills/testing-qa",
+        "ref": "main"
+      }
     }
   },
   "superpowers": {
     "walnut-ai": {
       "name": "walnut-ai",
       "displayName": "Walnut AI",
-      "description": "The complete Walnut AI skill suite — installs all official skills in one shot.",
+      "description": "The complete Walnut AI skill suite — installs all official skills in one shot. Gives Walnut AI deep expertise across frontend design, code review, git commits, API design, testing, database schema, security, refactoring, performance, documentation, and debugging.",
       "author": { "name": "Walnut AI", "email": "support@walnut.ai" },
       "version": "1.0.0",
       "skills": [
@@ -165,7 +178,8 @@
         "refactor",
         "performance",
         "docs-writer",
-        "debug"
+        "debug",
+        "testing-qa"
       ],
       "source": {
         "type": "github",

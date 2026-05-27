@@ -18,6 +18,7 @@
     "refactor",
     "performance",
     "docs-writer",
-    "debug"
+    "debug",
+    "testing-qa"
   ]
 }
