@@ -7,18 +7,5 @@
     "name": "Walnut AI",
     "email": "support@walnut.ai"
   },
-  "skills": [
-    "frontend-design",
-    "code-review",
-    "git-commit",
-    "api-design",
-    "test-writer",
-    "db-schema",
-    "security-audit",
-    "refactor",
-    "performance",
-    "docs-writer",
-    "debug",
-    "testing-qa"
-  ]
+  "skills": ["*"]
 }

@@ -167,20 +167,7 @@
       "description": "The complete Walnut AI skill suite — installs all official skills in one shot. Gives Walnut AI deep expertise across frontend design, code review, git commits, API design, testing, database schema, security, refactoring, performance, documentation, and debugging.",
       "author": { "name": "Walnut AI", "email": "support@walnut.ai" },
       "version": "1.0.0",
-      "skills": [
-        "frontend-design",
-        "code-review",
-        "git-commit",
-        "api-design",
-        "test-writer",
-        "db-schema",
-        "security-audit",
-        "refactor",
-        "performance",
-        "docs-writer",
-        "debug",
-        "testing-qa"
-      ],
+      "skills": ["*"],
       "source": {
         "type": "github",
         "url": "https://github.com/walnutai-labs/Walnut-Skills",
