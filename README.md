@@ -39,6 +39,11 @@ In the Walnut AI chat, use the `/skill install` command:
 | `performance` | Profile and optimize slow code — algorithmic complexity, caching, lazy loading, bundle size. | Development |
 | `docs-writer` | Write README files, JSDoc/TSDoc, inline comments, and technical documentation in clear prose. | Productivity |
 | `debug` | Systematic debugging — reads error traces, narrows root cause, suggests precise fixes. | Development |
+| `testing-qa` | Test strategy across unit, integration, and e2e levels. Coverage analysis, mocking patterns, framework-specific practices. | Development |
+| `ponytail` | Lazy senior dev mode — YAGNI, stdlib first, no unrequested abstractions. Forces the shortest solution that actually works. | Development |
+| `ponytail-audit` | Whole-repo audit for over-engineering. Ranked list of what to delete, simplify, or replace with stdlib. | Development |
+| `ponytail-debt` | Harvests every `ponytail:` shortcut comment into a debt ledger with ceilings and upgrade triggers. | Development |
+| `ponytail-gain` | Scoreboard of ponytail's measured impact on lines of code, cost, and speed. | Productivity |
 
 ## Install All Skills at Once
 
@@ -117,7 +122,17 @@ Walnut-Skills/
 │   │   └── SKILL.md
 │   ├── docs-writer/
 │   │   └── SKILL.md
-│   └── debug/
+│   ├── debug/
+│   │   └── SKILL.md
+│   ├── testing-qa/
+│   │   └── SKILL.md
+│   ├── ponytail/
+│   │   └── SKILL.md
+│   ├── ponytail-audit/
+│   │   └── SKILL.md
+│   ├── ponytail-debt/
+│   │   └── SKILL.md
+│   └── ponytail-gain/
 │       └── SKILL.md
 ├── superpowers/
 │   └── walnut-ai/
